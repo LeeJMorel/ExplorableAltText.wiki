@@ -55,27 +55,33 @@ npm run dev
 
 Visit http://localhost:3000 in your web browser to view the project.
 
+---
+
 ## How to Use the Application
 
 Once the project is running, you can:
 
-*     **Explore Data:** Browse and interact with tabular data using alternative text.
-*     **Interact with Tables:** Analyze data through keyboard navigation or other accessible interfaces.
-*     **Customize Settings:** Adjust preferences to tailor the experience to your needs.
+* **Explore Data:** Browse and interact with tabular data using alternative text.
+* **Interact with Tables:** Analyze data through keyboard navigation or other accessible interfaces.
+* **Customize Settings:** Adjust preferences to tailor the experience to your needs.
+
+---
 
 ## Contributing to the Project
 
 We welcome contributions! Follow these steps if you'd like to help:
 
-1.      Fork the repository and create a new branch.
-2.      Implement your changes and ensure they pass all tests.
-3.      Submit a pull request detailing your modifications.
-4.      Ensure all changes are designed with accessibility in mind—this project uses the Ariakit library to meet accessibility standards.
+1. Fork the repository and create a new branch.
+2. Implement your changes and ensure they pass all tests.
+3. Submit a pull request detailing your modifications.
+4. Ensure all changes are designed with accessibility in mind—this project uses the Ariakit library to meet accessibility standards.
+
+---
 
 ## Current Features
 
-    Drag-and-drop functionality for easy data interaction.
-    Downloadable HTML that includes accessible descriptions for tabular data.
+* Drag-and-drop functionality for easy data interaction.
+* Downloadable HTML that includes accessible descriptions for tabular data.
 
 
 _This wiki will grow as the project develops. Be sure to check back for updates!_
