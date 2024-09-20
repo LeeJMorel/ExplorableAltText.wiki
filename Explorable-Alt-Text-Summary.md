@@ -63,8 +63,10 @@ Umwelt is an authoring tool that enables screen reader users to create and switc
 
 This research benefits the development of accessible data visualization authoring tools for blind and low vision users by demonstrating the importance of treating non-visual modalities as equal to visual ones. By providing flexibility in editing and mapping data fields across different modalities, Umwelt addresses the need for tools that allow users to explore and create data representations effectively. Additionally, its approach to maintaining shared context and supporting collaboration between users with different sensory preferences and abilities offers valuable insights for designing inclusive authoring tools that allow for co-authoring in real world settings.
 
+![visualization of the described bullet point below](https://github.com/LeeJMorel/ExplorableAltText/blob/main/src/assets/Umwelt%20example%20chart%20imagry.png?raw=true)
 * Umwelt uses a set of simple heuristics to generate default multimodal representations based on a dataset’s typings and key. In doing so, Umwelt seeks to avoid presenting a user with a blank slate whenever possible, and to accelerate a user in producing commonly used multimodal representations.
 
+![visualization of the described bullet point below](https://github.com/LeeJMorel/ExplorableAltText/blob/main/src/assets/umwelt%20example%202.png?raw=true)
 * Example multi-modal representations created with Umwelt, expressing a range of key-value semantics. A) Two keys and one value. B) No keys and three values. Audio units represent the quantitative values’ distribution in 2 dimensions. C) One key and two values. Audio units represent looking up each value with the same key. D) Concatenated visualization and sonification. E) Layered visualization with concatenated sonification. F) Three keys and one value. G) An alternate visual representation for the same key-value semantics as A.
 
 
