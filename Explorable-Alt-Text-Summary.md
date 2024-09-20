@@ -1,8 +1,4 @@
-![The research poster used which is linked for access below](https://github.com/LeeJMorel/ExplorableAltText/blob/main/src/assets/poster.jpeg)
-
-[Link to the document for the poster above](https://docs.google.com/presentation/d/1o32bT1CkMvtj6XaxrgQYAxNsmiI-y1CU6jcCKrwypIE/edit?usp=sharing)
-
-For a review of the research concepts at a high level summary please refer to the [documentation](https://docs.google.com/document/d/1Yp_D6jHEap4AjpsCyxjzM6lNKywEBkWMPDyzcaj6-D0/edit?usp=sharing) or read this documentation below.
+For a review of the research concepts at a high level summary please refer to the [documentation](https://docs.google.com/document/d/1Yp_D6jHEap4AjpsCyxjzM6lNKywEBkWMPDyzcaj6-D0/edit?usp=sharing) or read this same documentation below.
 
 ---
 
