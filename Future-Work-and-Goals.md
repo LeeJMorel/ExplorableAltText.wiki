@@ -34,7 +34,7 @@ For larger tabular data that is difficult to navigate for keyboard users we want
 
 ### UI Design
 
-stuff blah blah
+![4 pages visualizing the UI described](https://github.com/LeeJMorel/ExplorableAltText/blob/main/src/assets/paper%20prototype.jpeg?raw=true)
 
 ---
 
